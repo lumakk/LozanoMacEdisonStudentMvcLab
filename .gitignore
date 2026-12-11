@@ -493,3 +493,14 @@ obj/
 *.db
 *.db-shm
 *.db-wal
+
+# Required by activity
+bin/
+obj/
+.vs/
+.vscode/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
